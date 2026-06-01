@@ -1,0 +1,40 @@
+Company: NovaDesk
+Product: NovaDesk CRM
+Version: 2.0
+
+OVERVIEW
+NovaDesk is a cloud-based CRM platform designed for small and medium businesses to manage leads, automate follow-ups, and close deals faster.
+
+PRICING
+- Starter Plan: $29/month — up to 5 users, 1000 contacts
+- Growth Plan: $79/month — up to 20 users, 10,000 contacts
+- Enterprise Plan: $199/month — unlimited users and contacts, priority support
+
+FEATURES
+- Lead management and pipeline tracking
+- Email automation and follow-up sequences
+- AI-powered deal scoring
+- Integration with Gmail, Outlook, Slack, and Zapier
+- Custom dashboards and reporting
+- Mobile app for iOS and Android
+
+INTEGRATIONS
+NovaDesk integrates with: Gmail, Outlook, Slack, Zapier, HubSpot, Stripe, and Salesforce.
+
+ONBOARDING
+New users get a 14-day free trial. Onboarding includes a 1-hour setup call with a dedicated success manager.
+
+SUPPORT
+- Email support for Starter plan
+- Live chat for Growth plan
+- 24/7 phone and chat support for Enterprise plan
+
+FAQ
+Q: Can I export my data?
+A: Yes, all plans support CSV and Excel export.
+
+Q: Is there a mobile app?
+A: Yes, available on iOS and Android.
+
+Q: Do you offer refunds?
+A: We offer a 30-day money-back guarantee on all plans.
