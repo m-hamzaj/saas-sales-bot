@@ -56,5 +56,8 @@ saas-sales-bot/
 ├── ingest.py       → Document ingestion pipeline
 └── .env            → API keys
 
+## 🌐 Live Demo
+👉 https://saas-sales-bot-oaebxe5p29iyrlmu7rzoxg.streamlit.app
+
 ## 👤 Built by Muhammad Hamza Javaid
 github.com/m-hamzaj
